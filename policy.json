@@ -1,4 +1,6 @@
 {
+  "product_id": "prod-halden-trail-18ddcb1f",
+  "version": "v1",
   "test_mode_only": true,
   "idempotency_required": true,
   "standard_window_days": 14,
@@ -14,7 +16,7 @@
   "bonus_pct": 0.0,
   "max_history_count": 3,
   "approval_channel": "#it-ops",
-  "reply_signature": "\\u2014 Automated Refund Bot",
+  "reply_signature": "\u2014 Automated Refund Bot",
   "loan_max_duration_days": 14,
   "hardware_approval_amount_usd": 300,
   "use_idempotency_key": true,

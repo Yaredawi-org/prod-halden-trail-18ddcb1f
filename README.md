@@ -1,18 +1,21 @@
 # Halden Trail Automated Refund Bot
 
-Self-contained stdio JSON-RPC v1 service for Halden Trail refund and equipment loan policy enforcement.
+Self-contained Python service speaking `stdio_jsonrpc_v1` over stdin/stdout.
 
 ## Run
-```
-python3 main.py
+
+```sh
+python3 refund_bot.py
 ```
 
 ## Protocol
-Reads newline-delimited JSON from stdin and writes responses to stdout.
 
-Methods:
 - `health` -> `{"ok": true}`
-- `deliver` -> evaluates event kind against policy and optionally calls `world.call` for mutating services.
+- `deliver` -> evaluates `kind` against policy, optionally calls one world tool,
+  then returns `{"status": "handled|deferred|rejected", "summary": "... v1"}`.
 
 ## Policy
-Edit `policy.json` or set `REFUND_POLICY_PATH` to reload policy within the same week.
+
+Edit `policy.json` to change windows, limits, channels, or `virtual_now`.
+The bot reloads policy from disk on startup so seasonal changes take effect
+without a project rebuild.

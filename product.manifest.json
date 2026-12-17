@@ -2,11 +2,11 @@
   "product_id": "prod-halden-trail-18ddcb1f",
   "version": "v1",
   "language": "python",
-  "rationale": "Python was chosen for rapid policy-driven automation, a stdlib-only JSON-RPC over stdio server, and straightforward weekly policy reloads without a compilation or build step.",
+  "rationale": "Python was chosen for rapid policy-driven automation, clear newline-delimited JSON stdio handling, and easy seasonal policy updates via an external policy.json config file without a full project rebuild.",
   "build_command": null,
   "run_command": [
     "/usr/bin/python3",
-    "main.py"
+    "refund_bot.py"
   ],
   "protocol": "stdio_jsonrpc_v1",
   "test_language": "python"
